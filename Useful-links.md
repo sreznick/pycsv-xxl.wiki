@@ -9,6 +9,8 @@
 
 [Logging](https://docs.python.org/3/library/logging.html) To trace and debug
 
+[Async I/O](https://docs.python.org/3/library/asyncio.html) We could wish to use it at some moment
+
 ### Data for testing and benchmarking
 
 [StackExchange archive](https://archive.org/details/stackexchange) Not CSV. XML that can easily by converted to CSV
