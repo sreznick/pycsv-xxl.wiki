@@ -1,7 +1,7 @@
 ### Helpful parts of standard libraries
-[Basic CSV processing](https://docs.python.org/3/library/csv.html) Can bbe resused for easy cases like small CSV totally processed in-memory
+[Basic CSV processing](https://docs.python.org/3/library/csv.html) Can be resused for easy cases like small CSV totally processed in-memory
 
-[Input/output](https://docs.python.org/3/library/io.html)
+[Input/output](https://docs.python.org/3/library/io.html) Must read and understand
 
 [And here](https://docs.python.org/3/library/functions.html#open)
 
