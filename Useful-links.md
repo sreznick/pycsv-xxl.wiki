@@ -7,6 +7,8 @@
 
 [And here](https://docs.python.org/3/tutorial/inputoutput.html#tut-files)
 
+[Logging](https://docs.python.org/3/library/logging.html) To trace and debug
+
 ### Data for testing and benchmarking
 
 [StackExchange archive](https://archive.org/details/stackexchange) Not CSV. XML that can easily by converted to CSV
