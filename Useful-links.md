@@ -11,6 +11,10 @@
 
 [Async I/O](https://docs.python.org/3/library/asyncio.html) We could wish to use it at some moment
 
+[Config parser](https://docs.python.org/3/library/configparser.html) To avoid reinventing bicycle
+
+[Command line parser](https://docs.python.org/3/library/argparse.html) And here
+
 ### Data for testing and benchmarking
 
 [StackExchange archive](https://archive.org/details/stackexchange) Not CSV. XML that can easily by converted to CSV
